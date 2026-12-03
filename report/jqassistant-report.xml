@@ -1,0 +1,538 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jqassistant-report xmlns="http://schema.jqassistant.org/report/v2.8">
+  <context>
+    <build>
+      <name>jQAssistant GraphML Plugin</name>
+      <timestamp>2026-12-03T13:51:28.319Z</timestamp>
+      <properties></properties>
+    </build>
+  </context>
+  <group id="jqassistant-plugin:Default" date="2026-12-03T13:51:45">
+    <description></description>
+    <group id="jqassistant-plugin-maven:Default" date="2026-12-03T13:51:45">
+      <description></description>
+      <constraint id="jqassistant-plugin-maven:GroupId">
+        <description>The groupId for jQAssistant plugin Maven projects must follow the pattern 'org.jqassistant.plugin.&lt;project&gt;'.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>93</duration>
+      </constraint>
+      <concept id="jqassistant-plugin-maven:ParentProject">
+        <description>Labels all Maven projects which declare "org.jqassistant.plugin:parent" as parent module with "Parent".</description>
+        <result>
+          <columns count="1" primary="parent">
+            <column>parent</column>
+          </columns>
+          <rows count="1">
+            <row key="491b629f9355500cbd20f4fdf7fb4ac3d11a7b8f0ee8971d359779e356cf7b4b">
+              <column name="parent">
+                <element language="Generic">Named</element>
+                <source fileName="/home/runner/work/jqassistant-graphml-plugin/jqassistant-graphml-plugin"></source>
+                <value>jQAssistant GraphML Plugin</value>
+              </column>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>1</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>114</duration>
+      </concept>
+      <constraint id="jqassistant-plugin-maven:MavenModulesMustUseParentGroupId">
+        <description>All Maven projects must define the same groupId as the parent of the plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>71</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineDeveloper">
+        <description>At least one developer must be specified in the "developers" section of the parent pom.xml of a plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>95</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineScmSection">
+        <description>A SCM section having both connection and developerConnection set to "scm:git:https://github.com/jqassistant-plugin/_repository-name_" must be specified in the parent pom.xml of a plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>79</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-maven:ParentProjectMustDefineUrl">
+        <description>The project URL must be defined in the parent pom.xml of a plugin project.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>147</duration>
+        <required-concept id="jqassistant-plugin-maven:ParentProject">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <duration>801</duration>
+    </group>
+    <group id="jqassistant-plugin-test:Default" date="2026-12-03T13:51:46">
+      <description></description>
+      <concept id="junit5:ParameterizedTestMethod">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.ParameterizedTest") and
+labels them with "Test", "Parameterized", and "Junit5".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>57</duration>
+      </concept>
+      <concept id="junit5:TestMethod">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.Test") and
+labels them with "Test" and "Junit5".</description>
+        <result>
+          <columns count="1" primary="Test">
+            <column>Test</column>
+          </columns>
+          <rows count="9">
+            <row key="d977220c9660c73e9ce35ec7df72e7452d6cdcb8a0b7e65b94dce331b3e1548b">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/report/impl/XmlGraphMLWriterTest.java" startLine="117" endLine="126">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void defaultDecorator()</value>
+              </column>
+            </row>
+            <row key="9654a585fc26abdd460a8a1565050834c76f81e8d304071efbd3ff4fd905ffcf">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/report/impl/XmlGraphMLWriterTest.java" startLine="157" endLine="181">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void decoratorFilter()</value>
+              </column>
+            </row>
+            <row key="ab13e45ea9e9582985b23ecd9ce9f69231c4240ba75acb4552530bc61f5eb31f">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/test/GraphMLReportPluginIT.java" startLine="75" endLine="118">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void renderGraphMLUsingSubgraph()</value>
+              </column>
+            </row>
+            <row key="9a3a8b10f39a8bde4578bfb3523e939c8722a0cb78523d537cbcc61375ea7105">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/test/GraphMLReportPluginIT.java" startLine="65" endLine="66">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void renderGraphML()</value>
+              </column>
+            </row>
+            <row key="4abe546420942efd0fa425642e7b2509c34d236844cc8a4aeef128a2449ca9d7">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/report/impl/XmlGraphMLWriterTest.java" startLine="130" endLine="153">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void allElements()</value>
+              </column>
+            </row>
+            <row key="6295872c76f3edd23beb5c5f5993fa3d47f5b681fb5ef111abd6e03354ecad71">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/test/GraphMLReportPluginIT.java" startLine="122" endLine="131">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void renderGraphMLUsingVirtualNode()</value>
+              </column>
+            </row>
+            <row key="6dab4c99d6bd2ca724915785b05d7b122d6f8a89dd5620fbc414f6897f8b421b">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/report/impl/XmlGraphMLWriterTest.java" startLine="101" endLine="113">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void ruleSpecificDecorator()</value>
+              </column>
+            </row>
+            <row key="53b06dc05aeb73c1d33a7261573027a95c693d42fe8d6e109ff360cab010d620">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/test/GraphMLReportPluginIT.java" startLine="70" endLine="71">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void renderGraphMLUsingVirtualRelation()</value>
+              </column>
+            </row>
+            <row key="f7726ed9d2ee48e19b25a2d12332bd3d15187293ac38c81094c1d91ed00ca7af">
+              <column name="Test">
+                <element language="Java">Method</element>
+                <source fileName="/org/jqassistant/plugin/graphml/test/GraphMLReportPluginIT.java" startLine="135" endLine="144">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>void uniqueElementsPerSubGraph()</value>
+              </column>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>9</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>65</duration>
+      </concept>
+      <concept id="junit5:TestTemplateMethod">
+        <description>Labels all methods annotated by "@org.junit.jupiter.api.TestTemplate"
+with "Junit5", "Test" and "Template".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>75</duration>
+      </concept>
+      <concept id="junit5:RepeatedTestMethod">
+        <description>Finds all test methods (i.e. annotated with "@org.junit.jupiter.api.RepeatedTest") and
+labels them with "Test", "Repeated", and "Junit5".</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>43</duration>
+      </concept>
+      <concept id="junit5:TestClass">
+        <description>Labels all classes containing test methods with "Test" and "Junit5".</description>
+        <result>
+          <columns count="2" primary="TestClass">
+            <column>TestClass</column>
+            <column>TestMethods</column>
+          </columns>
+          <rows count="2">
+            <row key="643e608f1917166e52abc4e2072e109d03b56fa19c845a4849064a9862488aaa">
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source fileName="/org/jqassistant/plugin/graphml/test/GraphMLReportPluginIT.java">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.graphml.test.GraphMLReportPluginIT</value>
+              </column>
+              <column name="TestMethods">
+                <value>void renderGraphML(), void renderGraphMLUsingVirtualRelation(), void renderGraphMLUsingSubgraph(), void renderGraphMLUsingVirtualNode(), void uniqueElementsPerSubGraph()</value>
+              </column>
+            </row>
+            <row key="dca35001085dd058e4e72159144e25c948122733c3df4938b0d023fae188eb61">
+              <column name="TestClass">
+                <element language="Java">Type</element>
+                <source fileName="/org/jqassistant/plugin/graphml/report/impl/XmlGraphMLWriterTest.java">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>org.jqassistant.plugin.graphml.report.impl.XmlGraphMLWriterTest</value>
+              </column>
+              <column name="TestMethods">
+                <value>void ruleSpecificDecorator(), void defaultDecorator(), void allElements(), void decoratorFilter()</value>
+              </column>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>2</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>94</duration>
+        <required-concept id="junit5:ParameterizedTestMethod">
+          <status>success</status>
+        </required-concept>
+        <required-concept id="junit5:TestMethod">
+          <status>success</status>
+        </required-concept>
+        <required-concept id="junit5:TestTemplateMethod">
+          <status>success</status>
+        </required-concept>
+        <required-concept id="junit5:RepeatedTestMethod">
+          <status>success</status>
+        </required-concept>
+      </concept>
+      <concept id="jqassistant-plugin-test:IT">
+        <description>Adds a label "IntegrationTest" to all non-abstract classes deriving from AbstractPluginIT or AbstractJavaPluginIT.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>117</duration>
+        <required-concept id="junit5:TestClass">
+          <status>success</status>
+        </required-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-test:IntegrationTestClassSuffix">
+        <description>All integration test classes must have the name suffix "IT" for being executed using the Maven Failsafe Plugin.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>28</duration>
+        <required-concept id="jqassistant-plugin-test:IT">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <duration>539</duration>
+    </group>
+    <group id="jqassistant-plugin-plugin:Default" date="2026-12-03T13:51:47">
+      <description></description>
+      <concept id="neo4j:Procedure">
+        <description>Labels all types annotated with "@org.neo4j.procedure.Procedure" with `Neo4j` and `Procedure`.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>46</duration>
+      </concept>
+      <concept id="jqassistant-plugin-plugin:PluginDescriptor">
+        <description>Labels jQAssistant plugin descriptor files with `jQAssistant` and `PluginDescriptor`.</description>
+        <result>
+          <columns count="2" primary="Artifact">
+            <column>Artifact</column>
+            <column>PluginDescriptor</column>
+          </columns>
+          <rows count="2">
+            <row key="1ae649be8111b415d7f06f9db96b7b4715c048c2111be880b0b95248548bd303">
+              <column name="Artifact">
+                <element language="Generic">ArtifactFile</element>
+                <source fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT.jar"></source>
+                <value>org.jqassistant.plugin:jqassistant-graphml-plugin:jar:2.2.0-SNAPSHOT</value>
+              </column>
+              <column name="PluginDescriptor">
+                <element language="Generic">File</element>
+                <source fileName="/META-INF/jqassistant-plugin.xml">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT.jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="jar" version="2.2.0-SNAPSHOT"></parent>
+                </source>
+                <value>/META-INF/jqassistant-plugin.xml</value>
+              </column>
+            </row>
+            <row key="6eb4617c9c12c5197058113ed4670aac9778bf0b25bfbbd45272e0f4bf967a8b">
+              <column name="Artifact">
+                <element language="Generic">ArtifactFile</element>
+                <source fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar"></source>
+                <value>org.jqassistant.plugin:jqassistant-graphml-plugin:test-jar:tests:2.2.0-SNAPSHOT</value>
+              </column>
+              <column name="PluginDescriptor">
+                <element language="Generic">File</element>
+                <source fileName="/META-INF/jqassistant-plugin.xml">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>/META-INF/jqassistant-plugin.xml</value>
+              </column>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>2</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>60</duration>
+      </concept>
+      <concept id="jqassistant-plugin-plugin:PluginRegistersProcedure">
+        <description>Creates a `REGISTERS` relation between all procedure class elements of the jQAssistant plugin
+            descriptor to the matching Java type.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>141</duration>
+        <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
+          <status>success</status>
+        </required-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-plugin:Neo4jProceduresMustBeRegistered">
+        <description>Types declaring Neo4j procedures must be registered.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>56</duration>
+        <required-concept id="neo4j:Procedure">
+          <status>success</status>
+        </required-concept>
+        <required-concept id="jqassistant-plugin-plugin:PluginRegistersProcedure">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <concept id="neo4j:UserFunction">
+        <description>Labels all types annotated with "@org.neo4j.procedure.UserFunction" with `Neo4j` and
+            `UserFunction`.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>44</duration>
+      </concept>
+      <concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction">
+        <description>Creates a `REGISTERS` relation between all function class elements of the jQAssistant plugin
+            descriptor to the matching Java type.</description>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="4">info</severity>
+        <duration>127</duration>
+        <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
+          <status>success</status>
+        </required-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-plugin:Neo4jUserFunctionsMustBeRegistered">
+        <description>Types declaring Neo4j user functions must be registered.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>36</duration>
+        <required-concept id="neo4j:UserFunction">
+          <status>success</status>
+        </required-concept>
+        <required-concept id="jqassistant-plugin-plugin:PluginRegistersUserFunction">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <constraint id="jqassistant-plugin-plugin:PluginDescriptorShouldProvideVersion">
+        <description>The jQAssistant XML Plugin descriptor ("/META-INF/jqassistant-plugin.xml") should provide a "version" attribute for its root element.</description>
+        <result>
+          <columns count="2" primary="Plugin">
+            <column>Plugin</column>
+            <column>Descriptor</column>
+          </columns>
+          <rows count="1">
+            <row key="3abf260428c67dedf4772e6722a15e488a6743adb8d5628ef1925f1df5c2e341">
+              <column name="Plugin">
+                <element language="Generic">ArtifactFile</element>
+                <source fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar"></source>
+                <value>org.jqassistant.plugin:jqassistant-graphml-plugin:test-jar:tests:2.2.0-SNAPSHOT</value>
+              </column>
+              <column name="Descriptor">
+                <element language="Generic">File</element>
+                <source fileName="/META-INF/jqassistant-plugin.xml">
+                  <parent fileName="/home/runner/.m2/repository/org/jqassistant/plugin/jqassistant-graphml-plugin/2.2.0-SNAPSHOT/jqassistant-graphml-plugin-2.2.0-SNAPSHOT-tests.test-jar" group="org.jqassistant.plugin" name="jqassistant-graphml-plugin" type="test-jar" version="2.2.0-SNAPSHOT" classifier="tests"></parent>
+                </source>
+                <value>/META-INF/jqassistant-plugin.xml</value>
+              </column>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>1</rowCount>
+        </verificationResult>
+        <status>warning</status>
+        <severity level="3">minor</severity>
+        <duration>145</duration>
+        <required-concept id="jqassistant-plugin-plugin:PluginDescriptor">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <duration>700</duration>
+    </group>
+    <group id="jqassistant-plugin-package:Default" date="2026-12-03T13:51:47">
+      <description></description>
+      <concept id="java:GeneratedLombokType">
+        <description>Labels types generated by Lombok as 'Generated' (requires 'lombok.addLombokGeneratedAnnotation=true' in 'lombok.config').</description>
+        <result>
+          <columns count="1" primary="GeneratedTypes">
+            <column>GeneratedTypes</column>
+          </columns>
+          <rows count="1">
+            <row key="98b6e8798d4cdf756d3ecd6293c91a61b20af82571c711f2844d28eea825628c">
+              <column name="GeneratedTypes">
+                <value>0</value>
+              </column>
+            </row>
+          </rows>
+        </result>
+        <verificationResult>
+          <success>false</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>warning</status>
+        <severity level="3">minor</severity>
+        <duration>44</duration>
+      </concept>
+      <concept id="java:GeneratedType">
+        <description>Reports the count of types labeled with `Generated`, grouped by containing artifact.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="3">minor</severity>
+        <duration>0</duration>
+        <providing-concept id="java:GeneratedLombokType">
+          <status>failure</status>
+        </providing-concept>
+      </concept>
+      <constraint id="jqassistant-plugin-package:PackagesMustHaveGroupIdPrefix">
+        <description>All package names used in a Maven project must start with the groupId.</description>
+        <verificationResult>
+          <success>true</success>
+          <rowCount>0</rowCount>
+        </verificationResult>
+        <status>success</status>
+        <severity level="2">major</severity>
+        <duration>96</duration>
+        <required-concept id="java:GeneratedType">
+          <status>success</status>
+        </required-concept>
+      </constraint>
+      <duration>158</duration>
+    </group>
+    <duration>158</duration>
+  </group>
+</jqassistant-report>
